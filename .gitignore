@@ -1,0 +1,38 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Environment & Secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# Supabase config (contains API keys)
+food-app-fe/lib/config/supabase_config.dart
+
+# Backend build artifacts
+food-app-be/target/
+
+# Logs
+*.log
+logs/
+
+# Dependencies
+node_modules/
+
+# Misc
+*.bak
+*.tmp
